@@ -1,0 +1,15 @@
+meteo,temperature,humidite,vent,jouer
+soleil,chaud,elevee,faible,non
+soleil,chaud,elevee,fort,non
+nuageux,chaud,elevee,faible,oui
+pluie,doux,elevee,faible,oui
+pluie,frais,normale,faible,oui
+pluie,frais,normale,fort,non
+nuageux,frais,normale,fort,oui
+soleil,doux,elevee,faible,non
+soleil,frais,normale,faible,oui
+pluie,doux,normale,faible,oui
+soleil,doux,normale,fort,oui
+nuageux,doux,elevee,fort,oui
+nuageux,chaud,normale,faible,oui
+pluie,doux,elevee,fort,non
