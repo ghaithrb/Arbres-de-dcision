@@ -86,7 +86,61 @@ Les scores sont affichés dans le terminal. `random_state=42` rend la séparatio
 
 ## Captures du TP
 
-Les captures originales extraites du document Word sont conservées dans `docs/screenshots/`. Elles montrent l'import des bibliothèques, la préparation des données, l'entraînement et les arbres obtenus.
+Les captures originales du TP sont conservées dans `docs/screenshots/`.
+
+### Capture 01 — Encodage des variables
+
+Conversion des variables catégorielles en colonnes indicatrices avec `pandas.get_dummies()`.
+
+![Capture 01 : encodage des variables avec pandas](docs/screenshots/capture_01.PNG)
+
+### Capture 02 — Arbre de décision Kyphosis
+
+Visualisation de l'arbre entraîné sur le jeu Kyphosis, avec les seuils de décision et les effectifs de chaque nœud.
+
+![Capture 02 : arbre de décision Kyphosis](docs/screenshots/capture_02.png)
+
+### Capture 03 — Préparation du jeu Kyphosis
+
+Import des bibliothèques, lecture du fichier Kyphosis, sélection des variables explicatives et séparation apprentissage/test.
+
+![Capture 03 : préparation des données Kyphosis](docs/screenshots/capture_03.png)
+
+### Capture 04 — Sélection des variables Joueur
+
+Chargement de `joueur.csv` et séparation des variables explicatives de la cible `Jouer`.
+
+![Capture 04 : chargement et sélection des variables Joueur](docs/screenshots/capture_04.PNG)
+
+### Capture 05 — Entraînement de l'arbre Joueur
+
+Ajustement du classifieur d'arbre de décision sur les variables encodées du jeu Joueur.
+
+![Capture 05 : entraînement de l'arbre Joueur](docs/screenshots/capture_05.PNG)
+
+### Capture 06 — Entraînement de l'arbre Kyphosis
+
+Création du classifieur et entraînement sur les données d'apprentissage Kyphosis.
+
+![Capture 06 : entraînement de l'arbre Kyphosis](docs/screenshots/capture_06.png)
+
+### Capture 07 — Évaluation du modèle Kyphosis
+
+Prédiction sur l'ensemble de test et affichage de la précision obtenue dans cette exécution du notebook.
+
+![Capture 07 : précision du modèle Kyphosis](docs/screenshots/capture_07.png)
+
+### Capture 08 — Arbre de décision Joueur
+
+Visualisation de l'arbre entraîné pour prédire si les conditions sont favorables au jeu.
+
+![Capture 08 : arbre de décision Joueur](docs/screenshots/capture_08.png)
+
+### Capture 09 — Bibliothèques utilisées
+
+Import de pandas et des fonctions de scikit-learn pour séparer les données, entraîner le modèle, l'évaluer et tracer l'arbre.
+
+![Capture 09 : imports des bibliothèques](docs/screenshots/capture_09.png)
 
 ## Améliorations apportées
 
@@ -101,7 +155,3 @@ Les captures originales extraites du document Word sont conservées dans `docs/s
 ## Auteur
 
 **Ghaith Riabi** - 3LIRID
-
-## Licence
-
-MIT.
